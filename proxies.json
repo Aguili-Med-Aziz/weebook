@@ -1,0 +1,6 @@
+{
+  "proxies": {
+    "proxy1": "https://user:pass@1.2.3.4:8080",
+    "proxy2": "https://5.6.7.8:3128"
+  }
+}
